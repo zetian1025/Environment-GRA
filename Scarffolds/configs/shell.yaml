@@ -1,0 +1,22 @@
+name: "shell"
+docstring: "runs the given command directly in bash."
+arguments:
+  - name: command
+    type: string
+    description: "The bash command to execute."
+    default: ""
+    required: false
+  - name: is_interactive
+    type: boolean
+    description: "Whether to run the command in interactive mode. (i.e. running python interpreter in command line)"
+    default: false
+    required: false
+  - name: expect
+    type: string
+    description: "The expected output of the command. Same as the `expect` parameter in python module `pexpect`."
+    required: false
+  - name: timeout
+    type: integer
+    description: "The maximum time to wait for the command to complete, in seconds."
+    default: 5
+    required: false

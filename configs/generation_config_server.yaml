@@ -1,0 +1,12 @@
+n: 8
+max_turns: 15
+project_name: ""
+experiment_name: ""
+log_path: "./outputs"
+n_gpus_per_node: 4
+nnodes: 1
+role_user: "user"
+role_assistant: "assistant"
+role_environment: "tool"
+context_mode: "splice"
+response_pattern: "<think>\n<your-thinking-process-here>\n</think>\n<tool_call>\n{\"name\": <function-name>, \"arguments\": <args-json-object>}\n</tool_call>"

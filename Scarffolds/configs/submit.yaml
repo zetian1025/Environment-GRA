@@ -1,0 +1,3 @@
+name: "submit"
+docstring: "submit your modification of the task repository when your have finished your modification. The submission process will be performed in the default task dictory path, so don't move the task repository into elsewhere."
+arguments: {}

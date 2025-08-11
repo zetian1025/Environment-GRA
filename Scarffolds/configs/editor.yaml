@@ -1,0 +1,33 @@
+name: "editor"
+docstring: >
+  Custom editing tool for viewing and editing files.
+arguments:
+  - name: command
+    type: string
+    description: "The command to run. Allowed options are: `view`, `insert`, `replace` and `create`."
+    required: true
+    enum: ["view", "insert", "replace", "create"]
+  - name: path
+    type: string
+    description: "Absolute path to file or directory."
+    required: true
+  - name: newline
+    type: string
+    description: "The newline of the file. Default is '\n'."
+    required: false
+  - name: insert_line
+    type: string
+    description: "The line to insert the new string. Required for `insert` command."
+    required: false
+  - name: start_line
+    type: string
+    description: "The start line of the range of viewing or replacing. Required for `view` or `replace` command."
+    required: false
+  - name: end_line
+    type: string
+    description: "The end line of the range of viewing or replacing. Required for `view` or `replace` command."
+    required: false
+  - name: new_str
+    type: string
+    description: "The new string to replace the old string, or insert into the file. Required for `insert`, `replace` and `create` command."
+    required: false

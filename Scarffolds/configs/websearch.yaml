@@ -1,0 +1,13 @@
+name: "websearch"
+docstring: >
+  Custom search tool to recieve external information
+arguments:
+  - name: query
+    type: string
+    description: "The query to search for."
+    required: true
+  - name: domain
+    type: string
+    description: "The domain to search in. Allowed options are: `cn` (abbr. for China) and `us` (abbr. for United States)."
+    required: true
+    enum: ["cn", "us"]

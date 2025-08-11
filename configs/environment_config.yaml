@@ -1,0 +1,3 @@
+image: ""
+tool_config_root_path: "./Scarffolds/configs"
+parsing_function: "xml"
